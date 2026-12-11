@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Theakam · Priyadarshini Tamilmani, Coimbatore</title>
-<meta name="description" content="Theakam is led by Priyadarshini Tamilmani, a determined and organised entrepreneur in Coimbatore.">
-<meta property="og:title" content="Theakam · Priyadarshini Tamilmani">
+<title>The Akam · Priyadarshini Tamilmani, Coimbatore</title>
+<meta name="description" content="The Akam is led by Priyadarshini Tamilmani, a determined and organised entrepreneur in Coimbatore.">
+<meta property="og:title" content="The Akam · Priyadarshini Tamilmani">
 <meta property="og:description" content="Determination, order and enterprise. From Coimbatore.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://theakam.com/">
@@ -230,6 +230,34 @@
   .motion .btn::after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.4) 50%,transparent 65%);transform:translateX(-100%);animation:shine 3.4s ease-in-out infinite}
   @keyframes shine{55%,100%{transform:translateX(100%)}}
   .pop{position:fixed;z-index:30;width:12px;height:12px;border-radius:50% 0 50% 50%;pointer-events:none}
+
+  /* the word Akam */
+  .akam{text-align:center;overflow:hidden;padding-bottom:20px}
+  .akam .head{margin-bottom:20px}
+  .akam-word{position:relative;height:clamp(240px,34vw,380px);display:grid;place-items:center}
+  .akam-word b{position:relative;font-size:clamp(4.4rem,13vw,10rem);line-height:1.5;color:var(--accent)}
+  .ring{position:absolute;left:50%;top:50%;width:clamp(220px,32vw,360px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:var(--pink);opacity:.45}
+  .ring:nth-child(2){background:var(--lav);scale:.82;opacity:.65}
+  .ring:nth-child(3){background:var(--butter);scale:.62;opacity:.8}
+  .motion .akam-word b{animation:bob 4s ease-in-out infinite alternate}
+  .motion .ring{animation:ripple 6s ease-in-out infinite alternate,blobby 8s ease-in-out infinite alternate}
+  .motion .ring:nth-child(2){animation-delay:-2s,-3s}
+  .motion .ring:nth-child(3){animation-delay:-4s,-5s}
+  @keyframes ripple{to{transform:scale(1.14)}}
+  @keyframes blobby{0%{border-radius:50%}50%{border-radius:42% 58% 55% 45%/52% 44% 56% 48%}100%{border-radius:56% 44% 43% 57%/45% 57% 43% 55%}}
+  .akam-text{max-width:660px;margin:30px auto 0;color:var(--soft);font-size:1.08em}
+  .akam-text p+p{margin-top:18px}
+  .akam-text em{font-family:var(--serif);color:var(--accent)}
+  .meanings{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin-top:46px}
+  .meanings li{width:220px;padding:26px 18px;border-radius:26px;background:var(--mint);transition:translate .3s}
+  .meanings li:nth-child(2){background:var(--peach)} .meanings li:nth-child(3){background:var(--sky)}
+  .meanings li:hover{translate:0 -8px}
+  .meanings b{display:block;font:600 1.7rem var(--serif)}
+  .meanings span{font-size:.92rem;color:var(--soft)}
+  .motion .meanings li{opacity:0;scale:.6;transition:opacity .5s,scale .6s cubic-bezier(.2,1.8,.4,1),translate .3s}
+  .motion .meanings.in li{opacity:1;scale:1}
+  .motion .meanings.in li:nth-child(2){transition-delay:.15s,.15s,0s}
+  .motion .meanings.in li:nth-child(3){transition-delay:.3s,.3s,0s}
 </style>
 </head>
 <body>
@@ -237,8 +265,9 @@
 <div class="progress" aria-hidden="true"></div>
 
 <header>
-  <a class="brand" href="#top">Theakam <span class="ta" lang="ta">அகம்</span></a>
+  <a class="brand" href="#top">The Akam <span class="ta" lang="ta">அகம்</span></a>
   <nav aria-label="Sections">
+    <a href="#akam">Akam</a>
     <a href="#meet">Priyadarshini</a>
     <a href="#strengths">Strengths</a>
     <a href="#way">Our way</a>
@@ -254,13 +283,33 @@
     <div class="hero-inner">
       <p class="eyebrow late">Coimbatore · Tamil Nadu</p>
       <h1 data-split>Built on <em>determination</em> and run with <em>order.</em></h1>
-      <p class="lead late">Theakam is led by Priyadarshini Tamilmani: a determined and organised entrepreneur from Coimbatore.</p>
+      <p class="lead late">The Akam is led by Priyadarshini Tamilmani: a determined and organised entrepreneur from Coimbatore.</p>
       <a class="btn late" href="#meet">Meet Priyadarshini</a>
     </div>
     <div class="cue" aria-hidden="true"></div>
   </div>
 
   <div class="ribbon-clip" aria-hidden="true"><div class="ribbon"><div></div></div><div class="ribbon two"><div></div></div></div>
+
+  <section class="akam" id="akam">
+    <div class="head reveal">
+      <p class="eyebrow">Our name</p>
+      <h2>Akam, the world within.</h2>
+    </div>
+    <div class="akam-word reveal">
+      <span class="ring" aria-hidden="true"></span><span class="ring" aria-hidden="true"></span><span class="ring" aria-hidden="true"></span>
+      <b class="ta" lang="ta">அகம்</b>
+    </div>
+    <div class="akam-text reveal">
+      <p>In Tamil, <em>akam</em> means what is inside: the home, the heart, the mind. The poets of the Sangam age used it for their poetry of love and the inner life, and used <em>puram</em> for the world outside.</p>
+      <p>It is a small word that holds a great deal. Home is where courage is gathered before the day begins, and the heart is where every good idea starts. The Akam stands for that quiet strength within.</p>
+    </div>
+    <ul class="meanings reveal">
+      <li><b>Home</b><span>where you belong</span></li>
+      <li><b>Heart</b><span>where warmth begins</span></li>
+      <li><b>Mind</b><span>where ideas take shape</span></li>
+    </ul>
+  </section>
 
   <section id="meet">
     <div class="wrap meet">
@@ -274,7 +323,7 @@
         <p class="eyebrow">Meet the owner</p>
         <h2>Priyadarshini Tamilmani</h2>
         <p>Priyadarshini is a determined woman who finishes what she starts. She brings an orderly mind to her work and a clear sense of where she wants to go.</p>
-        <p>As an entrepreneur in Coimbatore, she leads Theakam with a simple belief: a good idea grows when someone is prepared, persistent and true to their word.</p>
+        <p>As an entrepreneur in Coimbatore, she leads The Akam with a simple belief: a good idea grows when someone is prepared, persistent and true to their word.</p>
         <ul class="chips">
           <li>Determined</li><li>Organised</li><li>Entrepreneur</li><li>Self-driven</li><li>Mother</li>
         </ul>
@@ -335,7 +384,7 @@
 
   <section class="way" id="way">
     <div class="head reveal">
-      <p class="eyebrow">The Theakam way</p>
+      <p class="eyebrow">The Akam way</p>
       <h2>Simple things, done well.</h2>
     </div>
     <ol class="steps">
@@ -365,7 +414,7 @@
     <svg class="kolam" viewBox="-200 -200 400 400" aria-hidden="true"></svg>
     <div class="wrap reveal">
       <div class="ta" lang="ta">வணக்கம்</div>
-      <p>Welcome to Theakam, from Priyadarshini and from Coimbatore.</p>
+      <p>Welcome to The Akam, from Priyadarshini and from Coimbatore.</p>
       <a class="btn" href="#top">Back to the top ↑</a>
     </div>
   </section>
@@ -373,7 +422,7 @@
 </main>
 
 <footer>
-  <span>© 2026 Theakam · Priyadarshini Tamilmani</span>
+  <span>© 2026 The Akam · Priyadarshini Tamilmani</span>
   <span>Coimbatore, Tamil Nadu, India</span>
 </footer>
 
