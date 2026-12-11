@@ -258,6 +258,114 @@
   .motion .meanings.in li{opacity:1;scale:1}
   .motion .meanings.in li:nth-child(2){transition-delay:.15s,.15s,0s}
   .motion .meanings.in li:nth-child(3){transition-delay:.3s,.3s,0s}
+
+  /* find the hidden cats */
+  .game{background:linear-gradient(180deg,var(--cream),var(--mint) 55%,var(--cream));overflow:hidden}
+  .game-wrap{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr minmax(0,440px);gap:clamp(30px,6vw,80px);align-items:center}
+  .game-info h2{margin-bottom:22px}
+  .game-info p{color:var(--soft);max-width:46ch}
+  .game-info p+p{margin-top:14px}
+  .game-info p.eyebrow{color:var(--accent)}
+  .stages{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:30px;max-width:340px}
+  .stages button{width:100%;aspect-ratio:1;border-radius:18px;border:2px solid transparent;background:#fff;font:700 1.05rem var(--sans);color:var(--ink);cursor:pointer;display:grid;align-content:center;justify-items:center;line-height:1.05;transition:translate .2s,background .2s;box-shadow:0 4px 14px rgba(64,50,79,.08)}
+  .stages button small{font-size:.55rem;color:#e0a32e;min-height:.7rem}
+  .stages button:hover:not(:disabled),.stages button:focus-visible{translate:0 -3px}
+  .stages button.done{background:var(--butter)}
+  .stages button.current{border-color:var(--accent)}
+  .stages button:disabled{opacity:.4;cursor:not-allowed}
+  .game-col{display:grid;gap:14px;justify-items:center}
+  .game-frame{position:relative;aspect-ratio:400/560;width:100%;border-radius:30px;overflow:hidden;box-shadow:0 24px 60px rgba(64,50,79,.2);container-type:inline-size;background:#fff}
+  .game-frame svg{display:block;width:100%;height:100%;cursor:pointer;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+  .g-top{position:absolute;inset:12px 12px auto;display:flex;justify-content:space-between;gap:8px;pointer-events:none;font-size:max(11px,3.1cqw);font-weight:700}
+  .g-top span{background:rgba(255,255,255,.82);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);padding:5px 12px;border-radius:99px;white-space:nowrap}
+  .g-title{position:absolute;left:0;right:0;top:9.5%;text-align:center;pointer-events:none;color:#fff;font:700 32px/1.1 var(--sans);font-size:9.4cqw;letter-spacing:-.01em;
+    text-shadow:0 3px 0 #40324f,0 -3px 0 #40324f,3px 0 0 #40324f,-3px 0 0 #40324f,2px 2px 0 #40324f,-2px -2px 0 #40324f,2px -2px 0 #40324f,-2px 2px 0 #40324f,0 6px 16px rgba(64,50,79,.35)}
+  .g-toast{position:absolute;left:50%;top:23%;translate:-50% 0;background:rgba(255,255,255,.92);padding:7px 16px;border-radius:99px;font-weight:700;font-size:max(13px,3.6cqw);white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .4s,translate .4s}
+  .g-toast.show{opacity:1;translate:-50% 6px}
+  .g-over{position:absolute;inset:0;display:grid;place-items:center;background:rgba(255,247,248,.45);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);padding:20px}
+  .g-over[hidden]{display:none}
+  .g-card{background:#fff;border-radius:26px;padding:26px 22px;text-align:center;box-shadow:0 20px 50px rgba(64,50,79,.22);max-width:300px;animation:cardIn .55s cubic-bezier(.2,1.6,.4,1)}
+  @keyframes cardIn{from{scale:.6;opacity:0}}
+  .g-k{font:600 1.5rem/1.15 var(--serif)}
+  .g-stars{font-size:2.2rem;color:#f2b33d;letter-spacing:.12em;margin:4px 0}
+  .g-msg{color:var(--soft);font-size:.95rem;margin-bottom:18px}
+  .g-btns,.g-controls{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+  .gbtn{border:0;border-radius:99px;padding:12px 20px;font:700 .95rem var(--sans);cursor:pointer;background:var(--ink);color:#fff;transition:translate .2s,background .2s}
+  .gbtn:hover,.gbtn:focus-visible{translate:0 -2px;background:var(--accent)}
+  .gbtn.soft{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px rgba(64,50,79,.12)}
+  .gbtn.soft:hover,.gbtn.soft:focus-visible{background:var(--butter)}
+  .g-status{min-height:1.7em;text-align:center;color:var(--soft);font-weight:700}
+  @media (max-width:860px){.game-wrap{grid-template-columns:1fr}.game-col{max-width:440px;width:100%;margin:0 auto}.stages{max-width:420px}}
+
+  .game-frame.paused *{animation-play-state:paused!important}
+  .motion .game-frame.shake{animation:shake .3s}
+  @keyframes shake{25%{translate:-6px 0}75%{translate:6px 0}}
+  .dance,.d-head,.d-leg-l,.d-leg-r,.hc-in{transform-box:fill-box;transform-origin:50% 100%}
+  .d-arm-l{transform-box:fill-box;transform-origin:100% 0}
+  .d-arm-r{transform-box:fill-box;transform-origin:0 0}
+  .d-tail{transform-box:fill-box;transform-origin:0 100%}
+  .move-bop{--a1:-10deg;--a2:95deg;--sp:.42s}
+  .move-sway{--a1:100deg;--a2:150deg;--sp:.5s}
+  .move-hop{--a1:20deg;--a2:125deg;--sp:.36s}
+  .move-twirl{--a1:130deg;--a2:165deg;--sp:.4s}
+  .motion .move-bop .dance{animation:dBop var(--sp) ease-in-out infinite alternate}
+  .motion .move-sway .dance{animation:dSway calc(var(--sp)*2) ease-in-out infinite alternate}
+  .motion .move-hop .dance{animation:dHop calc(var(--sp)*2) cubic-bezier(.3,0,.5,1) infinite}
+  .motion .move-twirl .dance{animation:dTwirl 1.8s ease-in-out infinite}
+  .motion .dancer.yay .dance{animation:dYay 1s cubic-bezier(.3,0,.3,1)}
+  @keyframes dBop{from{transform:translateY(0) scale(1.04,.96)}to{transform:translateY(-14px) scale(.97,1.03)}}
+  @keyframes dSway{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}
+  @keyframes dHop{0%,100%{transform:translateY(0) scale(1.07,.93)}45%{transform:translateY(-38px) scale(.96,1.05)}60%{transform:translateY(-38px) rotate(6deg)}}
+  @keyframes dTwirl{0%,35%,100%{transform:scaleX(1)}50%{transform:scaleX(-1) translateY(-12px)}85%{transform:scaleX(-1)}}
+  @keyframes dYay{40%{transform:translateY(-50px) rotate(180deg)}to{transform:rotate(360deg)}}
+  .motion .d-arm-l{animation:armL var(--sp) ease-in-out infinite alternate}
+  .motion .d-arm-r{animation:armR var(--sp) ease-in-out infinite alternate-reverse}
+  @keyframes armL{from{transform:rotate(var(--a1))}to{transform:rotate(var(--a2))}}
+  @keyframes armR{from{transform:rotate(calc(var(--a1)*-1))}to{transform:rotate(calc(var(--a2)*-1))}}
+  .motion .d-head{animation:dHead calc(var(--sp)*2) ease-in-out infinite alternate}
+  @keyframes dHead{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}
+  .motion .d-tail{animation:dTail calc(var(--sp)*1.5) ease-in-out infinite alternate}
+  @keyframes dTail{from{transform:rotate(-16deg)}to{transform:rotate(14deg)}}
+  .motion .d-leg-l{animation:dLeg var(--sp) ease-in-out infinite alternate}
+  .motion .d-leg-r{animation:dLeg var(--sp) ease-in-out infinite alternate-reverse}
+  @keyframes dLeg{from{transform:translateY(0)}to{transform:translateY(-8px)}}
+
+  .hc.found .hc-in{animation:hcJig .45s ease-in-out infinite alternate}
+  @keyframes hcJig{from{transform:rotate(-9deg)}to{transform:rotate(9deg) translateY(-5px)}}
+  .g-ring{fill:none;stroke:#fff;stroke-width:4;filter:drop-shadow(0 0 3px #ad4a75);transform-box:fill-box;transform-origin:center;animation:cardIn .5s cubic-bezier(.2,1.6,.4,1)}
+  .g-hint{fill:rgba(255,255,255,.2);stroke:#fff;stroke-width:3;stroke-dasharray:9 7;transform-box:fill-box;transform-origin:center;animation:hintP .8s ease-in-out infinite alternate}
+  @keyframes hintP{to{transform:scale(1.07);stroke:#ad4a75}}
+  .g-miss{fill:none;stroke:#fff;stroke-width:3;transform-box:fill-box;transform-origin:center;animation:missA .6s ease-out forwards}
+  @keyframes missA{from{transform:scale(.3);opacity:1}to{transform:scale(1.6);opacity:0}}
+
+  .a-sway,.a-twinkle,.a-spin,.a-flick{transform-box:fill-box;transform-origin:50% 100%}
+  .a-twinkle,.a-spin{transform-origin:center}
+  .motion .a-drift{animation:aDrift 9s ease-in-out infinite alternate}
+  .motion .a-swim{animation:aSwim 5s ease-in-out infinite alternate}
+  .motion .a-sway{animation:aSway 3s ease-in-out infinite alternate}
+  .motion .a-twinkle{animation:aTwinkle 1.8s ease-in-out infinite alternate}
+  .motion .a-bob{animation:aBob 3s ease-in-out infinite alternate}
+  .motion .a-spin{animation:spin 12s linear infinite}
+  .motion .a-flick{animation:aFlick .5s ease-in-out infinite alternate}
+  @keyframes aDrift{to{transform:translateX(34px)}}
+  @keyframes aSwim{to{transform:translateX(-44px)}}
+  @keyframes aSway{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+  @keyframes aTwinkle{to{transform:scale(.55);opacity:.5}}
+  @keyframes aBob{to{transform:translateY(-16px)}}
+  @keyframes aFlick{to{transform:scale(1.05,.95)}}
+  .motion .g-glow{animation:aTwinkle 4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+  .p-petal,.p-spark{transform-box:fill-box;transform-origin:center}
+  .p-spark{opacity:0}
+  .motion .p-fall{animation:pFall linear infinite}
+  .motion .p-rain{animation:pRain linear infinite}
+  .motion .p-petal{animation:pPetal linear infinite}
+  .motion .p-rise{animation:pRise linear infinite}
+  .motion .p-spark{animation:pSpark ease-in-out infinite}
+  @keyframes pFall{to{transform:translate(30px,590px)}}
+  @keyframes pRain{to{transform:translate(-40px,600px)}}
+  @keyframes pPetal{50%{transform:translate(40px,290px) rotate(200deg)}to{transform:translate(-10px,590px) rotate(400deg)}}
+  @keyframes pRise{to{transform:translate(12px,-600px)}}
+  @keyframes pSpark{0%,100%{opacity:0;transform:scale(.2)}50%{opacity:1;transform:scale(1.3)}}
 </style>
 </head>
 <body>
@@ -271,6 +379,7 @@
     <a href="#meet">Priyadarshini</a>
     <a href="#strengths">Strengths</a>
     <a href="#way">Our way</a>
+    <a href="#game">Play</a>
   </nav>
 </header>
 
@@ -407,6 +516,42 @@
       <p class="eyebrow">At the heart of it</p>
       <h2>Proud mother of <span class="name">Kavin Krishna<svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 8C50 1 140 1 197 7"/></svg></span></h2>
       <p>Being Kavin Krishna's mother is part of who Priyadarshini is. He is close to her heart, and one more reason to keep building something to be proud of.</p>
+    </div>
+  </section>
+
+  <section class="game" id="game">
+    <div class="game-wrap">
+      <div class="game-info reveal">
+        <p class="eyebrow">Take a break</p>
+        <h2>Find the hidden cats</h2>
+        <p>One cat is dancing out in front. The others are hiding somewhere in the picture: behind a bush, on a rooftop, under the sea. Tap a hidden cat to find it.</p>
+        <p>There are ten stages, each a little harder than the last, and the cats choose new hiding spots every time you play.</p>
+        <ol class="stages" aria-label="Stages"></ol>
+      </div>
+      <div class="game-col">
+        <div class="game-frame">
+          <svg id="catScene" viewBox="0 0 400 560" role="img" aria-label="A picture with a dancing cat and hidden cats"></svg>
+          <div class="g-top" aria-hidden="true"><span class="g-stage"></span><span class="g-count"></span></div>
+          <p class="g-title" aria-hidden="true"></p>
+          <p class="g-toast" aria-hidden="true"></p>
+          <div class="g-over" hidden>
+            <div class="g-card">
+              <p class="g-k"></p>
+              <p class="g-stars"></p>
+              <p class="g-msg"></p>
+              <div class="g-btns">
+                <button class="gbtn" type="button" data-act="next">Next stage →</button>
+                <button class="gbtn soft" type="button" data-act="again">Play again</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="g-controls">
+          <button class="gbtn soft" type="button" data-act="hint">💡 Hint</button>
+          <button class="gbtn soft" type="button" data-act="shuffle">🔀 New hiding spots</button>
+        </div>
+        <p class="g-status" aria-live="polite"></p>
+      </div>
     </div>
   </section>
 
@@ -578,7 +723,7 @@
     }
 
     // confetti on tap, and once when the family line appears
-    addEventListener('click', e => { if (e.clientX || e.clientY) burst(e.clientX, e.clientY, 14); });
+    addEventListener('click', e => { if (e.target.closest && e.target.closest('.game')) return; if (e.clientX || e.clientY) burst(e.clientX, e.clientY, 14); });
     const name = $('.name');
     new IntersectionObserver(([e], o) => {
       if (!e.isIntersecting) return;
@@ -636,5 +781,6 @@
   frame();
 })();
 </script>
+<script src="game.js?v=1"></script>
 </body>
 </html>
