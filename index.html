@@ -1,12 +1,424 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Theakam</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theakam · Priyadarshini Tamilmani, Coimbatore</title>
+<meta name="description" content="Theakam is led by Priyadarshini Tamilmani, a determined and organised entrepreneur in Coimbatore with a gift for working with children.">
+<meta property="og:title" content="Theakam · Priyadarshini Tamilmani">
+<meta property="og:description" content="Care, order and determination. From Coimbatore.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://theakam.com/">
+<link rel="canonical" href="https://theakam.com/">
+<meta name="theme-color" content="#fbf4ea">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23a8432a'/%3E%3Cpath fill='none' stroke='%23fbf4ea' stroke-width='3' d='M32 8C44 20 44 24 32 32C20 24 20 20 32 8ZM32 56C20 44 20 40 32 32C44 40 44 44 32 56ZM8 32C20 20 24 20 32 32C24 44 20 44 8 32ZM56 32C44 44 40 44 32 32C40 20 44 20 56 32Z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;700&family=Noto+Serif+Tamil:wght@500;700&display=swap" rel="stylesheet">
+<script>
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window)
+    document.documentElement.classList.add('motion');
+</script>
+<style>
+  :root{
+    --cream:#fbf4ea; --paper:#fffaf3; --ink:#2a1b24; --soft:#6d5a62;
+    --terra:#a8432a; --marigold:#e9a23b; --teal:#14574f; --plum:#3d1d3a;
+    --serif:'Fraunces', Georgia, serif; --sans:'Manrope', system-ui, sans-serif;
+    --tamil:'Noto Serif Tamil', 'Tamil Sangam MN', serif;
+    --pad:clamp(22px, 6vw, 96px);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{background:var(--cream);color:var(--ink);font:500 clamp(16px,1.1vw,18px)/1.7 var(--sans);overflow-x:clip}
+  a{color:inherit}
+  h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+  h2{font-size:clamp(2.2rem,5.4vw,4.4rem)}
+  section[id]{scroll-margin-top:20px}
+  .eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--terra);margin-bottom:18px}
+  .ta{font-family:var(--tamil);letter-spacing:0}
+
+  .progress{position:fixed;inset:0 0 auto 0;height:3px;z-index:20;background:linear-gradient(90deg,var(--terra),var(--marigold),var(--teal));transform-origin:0 50%;transform:scaleX(0)}
+  header{position:fixed;inset:0 0 auto 0;z-index:15;display:flex;justify-content:space-between;align-items:center;padding:18px var(--pad);transition:background .3s,box-shadow .3s,padding .3s}
+  header.solid{background:rgba(251,244,234,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 1px 0 rgba(42,27,36,.08);padding-block:12px}
+  .brand{font:600 1.35rem var(--serif);text-decoration:none;display:flex;gap:10px;align-items:baseline}
+  .brand span{font:500 .9rem var(--tamil);color:var(--terra)}
+  nav{display:flex;gap:clamp(16px,3vw,38px);font-size:.9rem;font-weight:700}
+  nav a{text-decoration:none;background:linear-gradient(var(--terra),var(--terra)) 0 100%/0 2px no-repeat;transition:background-size .3s;padding-bottom:3px}
+  nav a:hover,nav a:focus-visible{background-size:100% 2px}
+  @media (max-width:620px){nav{display:none}}
+
+  /* hero */
+  .hero{min-height:100vh;min-height:100svh;position:relative;display:grid;place-items:center;text-align:center;padding:110px var(--pad) 90px;overflow:hidden}
+  .blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.42;pointer-events:none}
+  .b1{width:46vmax;height:46vmax;background:var(--marigold);top:-18vmax;right:-14vmax}
+  .b2{width:38vmax;height:38vmax;background:#e48a72;bottom:-16vmax;left:-12vmax}
+  .motion .blob{animation:drift 14s ease-in-out infinite alternate}
+  .motion .b2{animation-delay:-7s}
+  @keyframes drift{to{translate:4vmax 3vmax;scale:1.12}}
+  .kolam{position:absolute;left:50%;top:50%;width:min(112vmin,900px);aspect-ratio:1;translate:-50% -50%;opacity:.17;pointer-events:none;color:var(--terra)}
+  .kolam path,.kolam circle.line{fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round}
+  .kolam .dot{fill:currentColor}
+  .motion .kolam path,.motion .kolam circle.line{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 3.2s cubic-bezier(.6,.1,.2,1) forwards;animation-delay:var(--d,0s)}
+  .motion .kolam .dot{opacity:0;animation:pop .5s forwards;animation-delay:var(--d,0s)}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @keyframes pop{to{opacity:1}}
+  .hero-inner{position:relative;max-width:980px}
+  .hero h1{font-size:clamp(2.6rem,7.4vw,6.2rem);margin-bottom:26px}
+  .hero h1 em{font-weight:400;color:var(--terra)}
+  .hero p.lead{max-width:600px;margin:0 auto 34px;font-size:clamp(1.02rem,1.5vw,1.25rem);color:var(--soft)}
+  .motion .w{display:inline-block;opacity:0;transform:translateY(.7em) rotate(4deg);animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*90ms + .2s)}
+  .motion .late{opacity:0;animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:1.2s}
+  @keyframes rise{to{opacity:1;transform:none}}
+  .btn{display:inline-block;background:var(--ink);color:var(--cream);text-decoration:none;font-weight:700;padding:15px 30px;border-radius:99px;transition:translate .25s,background .25s}
+  .btn:hover,.btn:focus-visible{background:var(--terra);translate:0 -3px}
+  .cue{position:absolute;bottom:26px;left:50%;translate:-50% 0;width:24px;height:38px;border:2px solid var(--ink);border-radius:14px;opacity:.5}
+  .cue::after{content:'';position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--ink)}
+  .motion .cue::after{animation:cue 1.8s infinite}
+  @keyframes cue{70%{transform:translateY(13px);opacity:0}71%{transform:none;opacity:0}}
+  @media (max-height:700px){.cue{display:none}}
+
+  /* ribbon */
+  .ribbon-clip{overflow:hidden;position:relative;z-index:2;padding:16px 0;margin:-16px 0}
+  .ribbon{background:var(--plum);color:var(--cream);overflow:hidden;white-space:nowrap;padding:18px 0;rotate:-1.4deg;width:104%;margin-left:-2%}
+  .ribbon div{display:inline-block;will-change:transform;font:italic 400 clamp(1.4rem,3vw,2.3rem) var(--serif)}
+  .ribbon i{font-style:normal;color:var(--marigold);margin:0 .8em;font-size:.6em;vertical-align:middle}
+
+  section{padding:clamp(90px,13vw,170px) var(--pad);position:relative}
+  .wrap{max-width:1180px;margin:0 auto}
+
+  /* meet */
+  .meet{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,7vw,110px);align-items:center}
+  .arch{aspect-ratio:4/5;max-width:440px;width:100%;margin:0 auto;border-radius:999px 999px 28px 28px;background:linear-gradient(165deg,var(--terra),var(--plum));display:grid;place-items:center;position:relative;overflow:hidden;color:var(--cream)}
+  .arch::before{content:'';position:absolute;inset:16px;border:1px solid rgba(251,244,234,.35);border-radius:inherit}
+  .arch .kolam{width:118%;color:var(--marigold);opacity:.38}
+  .arch b{font:400 italic clamp(4.5rem,11vw,8rem) var(--serif);position:relative;text-shadow:0 6px 30px rgba(0,0,0,.35)}
+  .arch small{position:absolute;bottom:38px;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;font-weight:700}
+  .meet h2{margin-bottom:28px}
+  .meet p+p{margin-top:18px}
+  .meet p{color:var(--soft);max-width:56ch}
+  .meet p.eyebrow{color:var(--terra)}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px;list-style:none}
+  .chips li{border:1.5px solid rgba(42,27,36,.18);border-radius:99px;padding:7px 18px;font-size:.88rem;font-weight:700;background:var(--paper)}
+  @media (max-width:820px){.meet{grid-template-columns:1fr}.arch{max-width:340px}}
+
+  /* stacking cards */
+  .strengths{background:var(--paper)}
+  .head{max-width:760px;margin:0 auto 70px;text-align:center}
+  .stack{max-width:1000px;margin:0 auto;display:grid;gap:34px}
+  .card{position:sticky;top:calc(88px + var(--n)*22px);min-height:min(440px,66vh);border-radius:34px;padding:clamp(30px,5vw,68px);display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;color:var(--cream);transform-origin:50% 0;box-shadow:0 -10px 40px rgba(42,27,36,.14)}
+  .card h3{font-size:clamp(1.9rem,4vw,3.2rem);margin-bottom:18px}
+  .card p{max-width:50ch;opacity:.92}
+  .card .num{font:700 .8rem var(--sans);letter-spacing:.24em;display:block;margin-bottom:22px;color:#ffd58f}
+  .card svg{width:clamp(110px,17vw,210px);height:auto;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+  .c1{background:var(--terra)} .c2{background:var(--teal)} .c3{background:var(--plum)}
+  .motion .card svg *{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.8s cubic-bezier(.5,.1,.2,1) .15s}
+  .motion .card.drawn svg *{stroke-dashoffset:0}
+  @media (max-width:680px){
+    .card{grid-template-columns:1fr;gap:16px;min-height:430px;align-content:center}
+    .card svg{grid-row:1;width:92px}
+  }
+  @media (max-height:600px){.card{position:relative;top:0}}
+
+  /* statement */
+  .statement p{max-width:1000px;margin:0 auto;font:400 clamp(1.9rem,4.8vw,4rem)/1.28 var(--serif);text-align:center;text-wrap:balance}
+  .motion .statement p span{opacity:.13;transition:opacity .35s}
+  .motion .statement p span.on{opacity:1}
+
+  /* the way */
+  .way{background:var(--plum);color:var(--cream)}
+  .way .eyebrow{color:var(--marigold)}
+  .steps{max-width:700px;margin:0 auto;position:relative;list-style:none;padding-left:64px}
+  .steps::before,.steps .fill{content:'';position:absolute;left:15px;top:8px;bottom:8px;width:2px;background:rgba(251,244,234,.16)}
+  .steps .fill{background:linear-gradient(var(--marigold),#e48a72);transform-origin:50% 0}
+  .steps li:not(.fill){position:relative;padding-bottom:70px}
+  .steps li:last-child{padding-bottom:0}
+  .steps li:not(.fill)::before{content:'';position:absolute;left:-57px;top:6px;width:18px;height:18px;border-radius:50%;background:var(--plum);border:2px solid var(--marigold);transition:background .3s,box-shadow .3s}
+  .steps li.lit:not(.fill)::before{background:var(--marigold);box-shadow:0 0 0 7px rgba(233,162,59,.2)}
+  .steps h3{font-size:clamp(1.6rem,3vw,2.3rem);margin-bottom:8px}
+  .steps p{opacity:.8}
+
+  /* heart */
+  .heart{text-align:center;overflow:hidden}
+  .heart h2{max-width:900px;margin:0 auto 28px}
+  .heart p{max-width:620px;margin:0 auto;color:var(--soft)}
+  .heart p.eyebrow{margin-bottom:18px;color:var(--terra)}
+  .name{display:inline-block;color:var(--terra);font-style:italic;font-weight:400;position:relative;white-space:nowrap}
+  .name svg{position:absolute;left:0;bottom:-.12em;width:100%;height:.22em;overflow:visible}
+  .name path{fill:none;stroke:var(--marigold);stroke-width:4;stroke-linecap:round}
+  .motion .name path{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.4s ease .5s}
+  .motion .in .name path{stroke-dashoffset:0}
+  .float{position:absolute;color:var(--marigold);font-size:2rem;will-change:transform}
+  @media (max-width:760px){.float{display:none}}
+
+  /* close */
+  .close{background:linear-gradient(160deg,var(--terra),#7c2c22 70%,var(--plum));color:var(--cream);text-align:center;overflow:hidden}
+  .close .kolam{opacity:.18;color:var(--cream)}
+  .close .wrap{position:relative}
+  .close .ta{font-size:clamp(3rem,11vw,8rem);font-weight:700;line-height:1.4}
+  .close p{max-width:540px;margin:6px auto 36px;font-size:1.15rem}
+  .close .btn{background:var(--cream);color:var(--ink)}
+  .close .btn:hover,.close .btn:focus-visible{background:var(--marigold)}
+  footer{padding:34px var(--pad);display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between;font-size:.86rem;color:var(--soft)}
+
+  .motion .reveal{opacity:0;transform:translateY(46px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+  .motion .reveal.in{opacity:1;transform:none}
+</style>
 </head>
-<body style="font-family: sans-serif; text-align: center; padding-top: 20vh;">
-  <h1>Theakam</h1>
-  <p>Website coming soon.</p>
+<body>
+
+<div class="progress" aria-hidden="true"></div>
+
+<header>
+  <a class="brand" href="#top">Theakam <span class="ta" lang="ta">அகம்</span></a>
+  <nav aria-label="Sections">
+    <a href="#meet">Priyadarshini</a>
+    <a href="#strengths">Strengths</a>
+    <a href="#way">Our way</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <div class="hero">
+    <div class="blob b1"></div><div class="blob b2"></div>
+    <svg class="kolam" viewBox="-200 -200 400 400" aria-hidden="true"></svg>
+    <div class="hero-inner">
+      <p class="eyebrow late">Coimbatore · Tamil Nadu</p>
+      <h1 data-split>Where children are <em>cared for</em> and every detail has its <em>place.</em></h1>
+      <p class="lead late">Theakam is led by Priyadarshini Tamilmani: a determined, organised entrepreneur with a real gift for working with children.</p>
+      <a class="btn late" href="#meet">Meet Priyadarshini</a>
+    </div>
+    <div class="cue" aria-hidden="true"></div>
+  </div>
+
+  <div class="ribbon-clip" aria-hidden="true"><div class="ribbon"><div></div></div></div>
+
+  <section id="meet">
+    <div class="wrap meet">
+      <div class="arch reveal" role="img" aria-label="Monogram of Priyadarshini Tamilmani">
+        <svg class="kolam" viewBox="-200 -200 400 400" aria-hidden="true"></svg>
+        <b>PT</b>
+        <small>Founder</small>
+      </div>
+      <div class="reveal">
+        <p class="eyebrow">Meet the owner</p>
+        <h2>Priyadarshini Tamilmani</h2>
+        <p>Priyadarshini is a determined woman who finishes what she starts. She brings an orderly mind to her work, and the patience that comes from a lot of experience with children.</p>
+        <p>As an entrepreneur in Coimbatore, she leads Theakam with a simple belief: children do their best when the grown-ups around them are attentive, prepared and kind.</p>
+        <ul class="chips">
+          <li>Determined</li><li>Organised</li><li>Entrepreneur</li><li>Great with kids</li><li>Mother</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="strengths" id="strengths">
+    <div class="head reveal">
+      <p class="eyebrow">What she brings</p>
+      <h2>Three strengths, one steady hand.</h2>
+    </div>
+    <div class="stack">
+      <article class="card c1" style="--n:0">
+        <div>
+          <span class="num">01 · CARE</span>
+          <h3>At ease with children</h3>
+          <p>Every child is different. Her experience with kids has taught her to listen first, stay patient on the noisy days and notice the small things that matter to a little one.</p>
+        </div>
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <path pathLength="1" d="M60 104C28 84 12 66 12 44c0-14 11-24 24-24 11 0 20 7 24 17 4-10 13-17 24-17 13 0 24 10 24 24 0 22-16 40-48 60Z"/>
+          <circle pathLength="1" cx="45" cy="52" r="4"/><circle pathLength="1" cx="75" cy="52" r="4"/>
+          <path pathLength="1" d="M43 68c9 11 25 11 34 0"/>
+        </svg>
+      </article>
+      <article class="card c2" style="--n:1">
+        <div>
+          <span class="num">02 · ORDER</span>
+          <h3>Organised to the detail</h3>
+          <p>Plans made ahead, things kept where they belong, promises remembered. Good organisation is quiet work, and it is what lets everyone around her relax.</p>
+        </div>
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <rect pathLength="1" x="18" y="20" width="84" height="86" rx="12"/>
+          <path pathLength="1" d="M18 44h84M40 10v20M80 10v20"/>
+          <path pathLength="1" d="m34 64 7 7 12-13M66 66h20M34 86l7 7 12-13M66 88h20"/>
+        </svg>
+      </article>
+      <article class="card c3" style="--n:2">
+        <div>
+          <span class="num">03 · ENTERPRISE</span>
+          <h3>An entrepreneur at heart</h3>
+          <p>She sees what can be done and takes the first step. Setbacks are something to work through, and a good idea is something to build, patiently, until it stands.</p>
+        </div>
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <path pathLength="1" d="M60 108V58"/>
+          <path pathLength="1" d="M60 74C34 76 20 62 18 40c24-2 40 10 42 34Z"/>
+          <path pathLength="1" d="M60 58c0-28 16-44 44-44 1 28-16 45-44 44Z"/>
+          <path pathLength="1" d="M30 108h60"/>
+        </svg>
+      </article>
+    </div>
+  </section>
+
+  <section class="statement">
+    <p data-words>Determination is not loud. It is showing up again tomorrow, with the plan ready, everything in its place and a warm smile for the next child.</p>
+  </section>
+
+  <section class="way" id="way">
+    <div class="head reveal">
+      <p class="eyebrow">The Theakam way</p>
+      <h2>Simple things, done well.</h2>
+    </div>
+    <ol class="steps">
+      <li class="fill" aria-hidden="true"></li>
+      <li class="reveal"><h3>Listen</h3><p>Start by understanding the child, the parent and what is actually needed.</p></li>
+      <li class="reveal"><h3>Plan</h3><p>Think it through before the day begins, so nothing important is left to chance.</p></li>
+      <li class="reveal"><h3>Care</h3><p>Give full attention, with patience and warmth.</p></li>
+      <li class="reveal"><h3>Follow through</h3><p>Keep the promise, check the details and make tomorrow a little better.</p></li>
+    </ol>
+  </section>
+
+  <section class="heart">
+    <span class="float" style="left:9%;top:24%" data-speed=".22" aria-hidden="true">✦</span>
+    <span class="float" style="right:12%;top:18%;color:var(--terra)" data-speed="-.16" aria-hidden="true">●</span>
+    <span class="float" style="left:17%;bottom:16%;color:var(--teal)" data-speed="-.14" aria-hidden="true">✿</span>
+    <span class="float" style="right:20%;bottom:18%" data-speed=".14" aria-hidden="true">✦</span>
+    <div class="wrap reveal">
+      <p class="eyebrow">At the heart of it</p>
+      <h2>Proud mother of <span class="name">Kavin Krishna<svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M3 8C50 1 140 1 197 7"/></svg></span></h2>
+      <p>Being Kavin Krishna's mother is part of who Priyadarshini is. It keeps her work close to the heart, and reminds her that every child she meets is someone's whole world.</p>
+    </div>
+  </section>
+
+  <section class="close">
+    <svg class="kolam" viewBox="-200 -200 400 400" aria-hidden="true"></svg>
+    <div class="wrap reveal">
+      <div class="ta" lang="ta">வணக்கம்</div>
+      <p>Welcome to Theakam, from Priyadarshini and from Coimbatore.</p>
+      <a class="btn" href="#top">Back to the top ↑</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <span>© 2026 Theakam · Priyadarshini Tamilmani</span>
+  <span>Coimbatore, Tamil Nadu, India</span>
+</footer>
+
+<script>
+(() => {
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const motion = document.documentElement.classList.contains('motion');
+  const clamp = v => Math.min(1, Math.max(0, v));
+
+  // Kolam: dots and looping petals, drawn ring by ring
+  const NS = 'http://www.w3.org/2000/svg';
+  $$('svg.kolam').forEach(svg => {
+    const add = (tag, attrs, turn, delay) => {
+      const el = document.createElementNS(NS, tag);
+      for (const k in attrs) el.setAttribute(k, attrs[k]);
+      if (turn) el.setAttribute('transform', `rotate(${turn})`);
+      el.setAttribute('pathLength', '1');
+      el.style.setProperty('--d', delay + 's');
+      svg.appendChild(el);
+    };
+    for (let i = 0; i < 8; i++) {
+      const a = i * 45;
+      add('path', {d: 'M0 0C34-30 34-66 0-92C-34-66-34-30 0 0Z'}, a, i * .09);
+      add('path', {d: 'M0-92C46-108 40-156 0-156C-40-156-46-108 0-92Z'}, a + 22.5, .7 + i * .09);
+      add('path', {d: 'M-62-150C-40-196 40-196 62-150M-18-170C-6-188 6-188 18-170'}, a, 1.4 + i * .09);
+    }
+    [30, 118, 192].forEach((r, i) => add('circle', {r, class: 'line'}, 0, .4 + i * .6));
+    [[0, 1, 0], [62, 8, 22.5], [124, 16, 0], [178, 16, 11.25]].forEach(([r, n, off], ring) => {
+      for (let i = 0; i < n; i++) {
+        const t = (i / n * 360 + off) * Math.PI / 180;
+        add('circle', {cx: r * Math.sin(t), cy: -r * Math.cos(t), r: 3.4, class: 'dot'}, 0, ring * .25 + i * .03);
+      }
+    });
+  });
+
+  // Hero headline, word by word
+  if (motion) {
+    let i = 0;
+    const split = node => [...node.childNodes].forEach(c => {
+      if (c.nodeType === 1) return split(c);
+      const frag = document.createDocumentFragment();
+      c.textContent.split(/( +)/).forEach(part => {
+        if (!part.trim()) return frag.append(part);
+        const s = document.createElement('span');
+        s.className = 'w'; s.style.setProperty('--i', i++); s.textContent = part;
+        frag.append(s);
+      });
+      c.replaceWith(frag);
+    });
+    split($('[data-split]'));
+  }
+
+  const statement = $('[data-words]');
+  statement.innerHTML = statement.textContent.trim().split(/\s+/).map(w => `<span>${w}</span>`).join(' ');
+  const words = $$('span', statement);
+
+  const ribbon = $('.ribbon div');
+  ribbon.innerHTML = ['Patience', 'Order', 'Determination', 'Enterprise', 'Warmth', 'Coimbatore']
+    .map(w => `${w}<i>✦</i>`).join('').repeat(4);
+
+  const bar = $('.progress'), header = $('header');
+  const cards = $$('.card'), steps = $('.steps'), fill = $('.steps .fill');
+  const dots = $$('.steps li:not(.fill)'), floats = $$('.float');
+  const heroKolam = $('.hero .kolam'), arch = $('.arch .kolam'), closeKolam = $('.close .kolam');
+
+  if (motion) {
+    const io = new IntersectionObserver(entries => entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      e.target.classList.add(e.target.matches('.card') ? 'drawn' : 'in');
+      io.unobserve(e.target);
+    }), {threshold: .18});
+    $$('.reveal, .card').forEach(el => io.observe(el));
+  }
+
+  let ticking = false;
+  function frame() {
+    ticking = false;
+    const y = scrollY, vh = innerHeight;
+    const max = document.documentElement.scrollHeight - vh;
+    bar.style.transform = `scaleX(${max > 0 ? clamp(y / max) : 0})`;
+    header.classList.toggle('solid', y > 40);
+    if (!motion) return;
+
+    ribbon.style.transform = `translateX(${-(y * .35) % (ribbon.offsetWidth / 4)}px)`;
+    if (y < vh * 1.2) heroKolam.style.transform = `rotate(${y * .08}deg) scale(${1 + y / vh * .22})`;
+    arch.style.transform = `rotate(${y * .05}deg)`;
+    closeKolam.style.transform = `rotate(${-y * .04}deg)`;
+
+    // each card shrinks a little as the next one slides over it
+    cards.forEach((card, i) => {
+      const next = cards[i + 1];
+      if (!next) return;
+      const gap = next.getBoundingClientRect().top - card.getBoundingClientRect().top;
+      const covered = clamp(1 - (gap - 22) / card.offsetHeight);
+      card.style.transform = `scale(${1 - covered * .06})`;
+      card.style.filter = covered > .01 ? `brightness(${1 - covered * .18})` : '';
+    });
+
+    const s = statement.getBoundingClientRect();
+    const read = clamp((vh * .85 - s.top) / (s.height + vh * .3));
+    words.forEach((w, i) => w.classList.toggle('on', i < read * words.length));
+
+    const r = steps.getBoundingClientRect();
+    const line = vh * .65;
+    fill.style.transform = `scaleY(${clamp((line - r.top) / r.height)})`;
+    dots.forEach(li => li.classList.toggle('lit', li.getBoundingClientRect().top < line));
+
+    floats.forEach(f => {
+      const p = f.parentElement.getBoundingClientRect();
+      f.style.transform = `translateY(${(p.top + p.height / 2 - vh / 2) * f.dataset.speed}px) rotate(${y * .1}deg)`;
+    });
+  }
+  const request = () => { if (!ticking) { ticking = true; requestAnimationFrame(frame); } };
+  addEventListener('scroll', request, {passive: true});
+  addEventListener('resize', request);
+  frame();
+})();
+</script>
 </body>
 </html>
